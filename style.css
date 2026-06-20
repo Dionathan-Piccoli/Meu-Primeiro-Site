@@ -1,0 +1,153 @@
+table {
+        margin: 0 auto; 
+        text-align: center;
+        width: 40%;
+        max-width: 600px;
+        border-collapse: collapse;
+        border: 5px solid #727070;
+        padding: 0 15px;
+        border-right: 5px solid #727070;
+
+        }
+
+
+        .conteudo-secao li {
+            margin-bottom: 12px; 
+            line-height: 1.5;
+        }
+
+        .conteudo-secao {
+            display: none; 
+            margin: 0 auto;
+            padding: 20px;
+            border: 5px solid #727070;      
+            border-radius: 0 0 8px 8px;
+            width: 40%;
+            max-width: 600px;
+            background-color: #fcfcfc;
+            box-sizing: border-box;
+        }
+
+        .conteudo-secao h2 {
+            text-align: center;
+            margin-top: 0;
+            padding-top: 10px;
+        }
+        textarea {
+        resize: none; 
+    }
+        .item-lista {
+            display: list-item;
+            list-style-type: disc;
+            list-style-position: inside;
+            padding-left: 10px;
+            vertical-align: middle;
+        }
+
+:root {
+  --cor-fundo: #ffffff;
+  --cor-texto: #333333;
+  --cor-input: #f4f4f4;
+}
+
+body.dark-mode {
+  --cor-fundo: #121212;
+  --cor-texto: #ffffff;
+  --cor-input: #242424;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+input, textarea {
+  background-color: var(--cor-input);
+  color: var(--cor-texto);
+}
+
+body.dark-mode .conteudo-secao {
+    background-color: #242424;
+    color: #ffffff;
+}
+
+
+body.dark-mode table a, 
+body.dark-mode .conteudo-secao a {
+    color: #4da6ff;         
+}
+
+body.dark-mode {
+  --cor-fundo: #121212;
+  --cor-texto: #ffffff;
+  --cor-input: #ffffff;
+}
+
+
+body.dark-mode input, 
+body.dark-mode textarea {
+    color: #000000;
+}
+
+.toast-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.toast {
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.25);
+    min-width: 250px;
+    transition: opacity 0.3s ease;
+}
+
+.toast.sucesso {
+    background-color: #2ec4b6 
+}
+
+.toast.erro {
+    background-color: #e71d36 
+}
+
+ body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+
+        /* Estilo do botão */
+        .btn-enviar {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn-enviar:hover {
+            background-color: #0056b3;
+        }
+
+        /* Mensagem de sucesso (escondida por padrão) */
+        .mensagem-sucesso {
+            display: none; /* Esconde o elemento */
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            border-radius: 5px;
+            width: fit-content;
+        }
